@@ -1,0 +1,112 @@
+{
+  "nodes": {
+    "lk2nd": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794062558,
+        "narHash": "sha256-RCEQGE1gJUpakZecdnh8ZeZygDeO5nSpd0GVUuXV8oU=",
+        "owner": "msm8916-mainline",
+        "repo": "lk2nd",
+        "rev": "cf45aefd22d744b2bf9b39455afae697ce430063",
+        "type": "github"
+      },
+      "original": {
+        "owner": "msm8916-mainline",
+        "repo": "lk2nd",
+        "type": "github"
+      }
+    },
+    "nixos": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "path": "./nixos",
+        "type": "path"
+      },
+      "original": {
+        "path": "./nixos",
+        "type": "path"
+      },
+      "parent": []
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1795234589,
+        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "qhypstub": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1665840453,
+        "narHash": "sha256-+x4yxgH2FPr+l7y91yfcc29+3OGx9Z4u+damET4LIzo=",
+        "owner": "msm8916-mainline",
+        "repo": "qhypstub",
+        "rev": "fca3c513b6fb5e5b8fabae21dac1f4a5c0b51bc6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "msm8916-mainline",
+        "repo": "qhypstub",
+        "type": "github"
+      }
+    },
+    "qtestsign": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1783670402,
+        "narHash": "sha256-IQ9VuGcFSJSt/gSVSR7mlusxEzOZkosjb01FACN1ZB8=",
+        "owner": "msm8916-mainline",
+        "repo": "qtestsign",
+        "rev": "0eef3b552b1ada848f22bad38ab2e40407307c5b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "msm8916-mainline",
+        "repo": "qtestsign",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "lk2nd": "lk2nd",
+        "nixos": "nixos",
+        "nixpkgs": "nixpkgs",
+        "qhypstub": "qhypstub",
+        "qtestsign": "qtestsign",
+        "uboot": "uboot"
+      }
+    },
+    "uboot": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795287814,
+        "narHash": "sha256-pxhSurF2fyrTeKrC/ibWho9C9C+YA+VA7u3nWz0EHhw=",
+        "owner": "u-boot",
+        "repo": "u-boot",
+        "rev": "e578056c766d653270b14557c2a9d8daec414c17",
+        "type": "github"
+      },
+      "original": {
+        "owner": "u-boot",
+        "repo": "u-boot",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
